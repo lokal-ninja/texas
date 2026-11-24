@@ -1,6 +1,6 @@
 ---
 title: Conway
 url: /conway/
-latitude: 35.209
+latitude: 35.214
 longitude: -101.383
 ---

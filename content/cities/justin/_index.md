@@ -1,6 +1,6 @@
 ---
 title: Justin
 url: /justin/
-latitude: 33.07
-longitude: -97.296
+latitude: 33.111
+longitude: -97.297
 ---
